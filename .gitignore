@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.playwright/
+test-results/
+playwright-report/
+*.log
+.DS_Store
+.env
+.env.*
+design-craft/
+materials/
+google_drive/

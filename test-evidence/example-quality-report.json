@@ -1,0 +1,121 @@
+{
+  "tool": "Tabula",
+  "version": "1.0.0",
+  "generatedAt": "2026-12-09T21:49:37.915Z",
+  "file": {
+    "name": "sample-data.csv",
+    "size": 424
+  },
+  "before": {
+    "rows": 8,
+    "columns": 6
+  },
+  "after": {
+    "rows": 6,
+    "columns": 6
+  },
+  "operations": [
+    {
+      "step": 1,
+      "labelKey": "ops.trim",
+      "params": {},
+      "rowsAfter": 8,
+      "cellsChanged": 1
+    },
+    {
+      "step": 2,
+      "labelKey": "ops.removeDuplicates",
+      "params": {},
+      "rowsAfter": 7,
+      "cellsChanged": 0
+    },
+    {
+      "step": 3,
+      "labelKey": "ops.removeEmptyRows",
+      "params": {},
+      "rowsAfter": 6,
+      "cellsChanged": 0
+    }
+  ],
+  "problems": [
+    {
+      "rule": "invalid-email",
+      "severity": "possible",
+      "column": "email",
+      "count": 2,
+      "messageKey": "quality.invalidEmail",
+      "params": {
+        "column": "email",
+        "count": 2
+      }
+    },
+    {
+      "rule": "mixed-types",
+      "severity": "possible",
+      "column": "signup date",
+      "count": 1,
+      "messageKey": "quality.mixedTypes",
+      "params": {
+        "column": "signup date",
+        "count": 1,
+        "example": "2024-13-40"
+      }
+    },
+    {
+      "rule": "date-format-mixed",
+      "severity": "possible",
+      "column": "signup date",
+      "count": 3,
+      "messageKey": "quality.dateFormats",
+      "params": {
+        "column": "signup date",
+        "count": 3
+      }
+    },
+    {
+      "rule": "invalid-number",
+      "severity": "confirmed",
+      "column": "amount",
+      "count": 1,
+      "messageKey": "quality.invalidNumber",
+      "params": {
+        "column": "amount",
+        "count": 1
+      }
+    },
+    {
+      "rule": "mixed-types",
+      "severity": "possible",
+      "column": "amount",
+      "count": 1,
+      "messageKey": "quality.mixedTypes",
+      "params": {
+        "column": "amount",
+        "count": 1,
+        "example": "N/A"
+      }
+    },
+    {
+      "rule": "missing-values",
+      "severity": "info",
+      "column": "notes",
+      "count": 1,
+      "messageKey": "quality.missingValues",
+      "params": {
+        "column": "notes",
+        "count": 1,
+        "total": 6
+      }
+    }
+  ],
+  "summary": {
+    "emptyCells": 1,
+    "emptyRows": 0,
+    "emptyColumns": 0,
+    "duplicateRows": 0,
+    "whitespaceIssues": 0
+  },
+  "warnings": [
+    "delimiter-uncertain"
+  ]
+}

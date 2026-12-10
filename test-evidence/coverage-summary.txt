@@ -1,0 +1,15 @@
+ Test Files  10 passed (10)
+      Tests  138 passed (138)
+ % Coverage report from v8
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+All files          |   59.39 |    80.47 |   72.72 |   59.39 |                   
+All files          |   59.39 |    80.47 |   72.72 |   59.39 |                   
+ tabula            |       0 |        0 |       0 |       0 |                   
+  ...ght.config.ts |       0 |        0 |       0 |       0 | 1-15              
+
+Notes (honest):
+- Pure logic (src/lib): cleanOps 92%, csv 90%, quality 97%, recipes 97%, history 94%, export 85%, report 100%.
+- engine.ts 22%: the Web Worker path is exercised by Playwright e2e in real Chromium, not by jsdom tests.
+- workers/process.worker.ts 0% in unit runs (same reason; covered end-to-end by the e2e journey).
+- React screens and config files are covered by the 4 e2e tests, not counted well by v8 unit coverage.
+- Overall statements 59.4% (all files incl. config/worker/screens).

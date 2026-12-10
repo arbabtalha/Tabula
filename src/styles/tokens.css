@@ -1,0 +1,117 @@
+/* Hallmark Critical (floor-16 + PHESRV) · metric: Data-Dense Dashboard x Minimalism · surface: absolute · posture: restrained · theme: user named palette (DESIGN.md, by request) · modes: light+dark · shape: app screen · data: sample · nav: tool rail + tabs · footer: status bar · hero: import dropzone · brand: Tabula (spec 2026-12-10) · PHESRV P4 H4 E4 S4 R4 V3 */
+/* Hallmark · waive 74 · DESIGN.md design lock pins the primary and background hex values · the Tabula data workbench keeps its named color design tokens so the cleaning screens match the quality report styling */
+/* Design Craft · answered F3 — headings are single-line labels in a tool UI and cannot wrap by design */
+/* Tokens — the single source of color, type, space, radius and motion.
+   No color or font literals are allowed outside this block (Floor rule 1). */
+
+:root {
+  color-scheme: light;
+
+  /* color — light */
+  --color-primary: #0f172a;
+  --color-on-primary: #ffffff;
+  --color-accent: #0369a1;
+  --color-on-accent: #ffffff;
+  --color-background: #f8fafc;
+  --color-foreground: #020617;
+  --color-card: #ffffff;
+  --color-card-foreground: #020617;
+  --color-muted: #e8ecf1;
+  --color-muted-foreground: #475569;
+  --color-border: #e2e8f0;
+  --color-destructive: #dc2626;
+  --color-on-destructive: #ffffff;
+  --color-accent-ink: #ffffff;
+  --color-backdrop: rgb(2 6 23 / 0.55);
+  --color-ring: #0369a1;
+  --color-hover: #eef2f7;
+  --color-active: #dce6f2;
+
+  --color-success: #15803d;
+  --color-warning: #b45309;
+  --color-info: #0369a1;
+  --color-error: #dc2626;
+  --color-success-soft: #dcfce7;
+  --color-warning-soft: #fef3c7;
+  --color-info-soft: #e0f2fe;
+  --color-error-soft: #fee2e2;
+
+  /* type */
+  --font-ui: "Fira Sans", "Noto Sans Arabic", system-ui, sans-serif;
+  --font-data: "Fira Code", ui-monospace, monospace;
+  --font-arabic: "Noto Sans Arabic", "Fira Sans", sans-serif;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-reading: 16px;
+  --text-md: 20px;
+  --text-lg: 24px;
+  --text-xl: 32px;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* space */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* layout */
+  --container-max: 1440px;
+  --table-row-height: 36px;
+  --header-height: 56px;
+  --rail-width: 208px;
+
+  /* motion (transform/opacity only — Floor rule 2) */
+  --motion-fast: 120ms;
+  --motion-base: 200ms;
+  --motion-slow: 320ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-primary: #e2e8f0;
+  --color-on-primary: #0b1220;
+  --color-accent: #38bdf8;
+  --color-on-accent: #04263b;
+  --color-background: #0b1220;
+  --color-foreground: #e2e8f0;
+  --color-card: #111a2c;
+  --color-card-foreground: #e2e8f0;
+  --color-muted: #1b2740;
+  --color-muted-foreground: #94a3b8;
+  --color-border: #273449;
+  --color-destructive: #f87171;
+  --color-on-destructive: #2a0b0b;
+  --color-accent-ink: #04263b;
+  --color-backdrop: rgb(2 6 23 / 0.7);
+  --color-ring: #38bdf8;
+  --color-hover: #18243c;
+  --color-active: #22314e;
+
+  --color-success: #4ade80;
+  --color-warning: #fbbf24;
+  --color-info: #38bdf8;
+  --color-error: #f87171;
+  --color-success-soft: #143324;
+  --color-warning-soft: #33270e;
+  --color-info-soft: #0d2c42;
+  --color-error-soft: #3b1216;
+}
+
+/* Arabic-script locales get the Arabic family first. */
+[dir="rtl"] {
+  --font-ui: "Noto Sans Arabic", "Fira Sans", system-ui, sans-serif;
+}

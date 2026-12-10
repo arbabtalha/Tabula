@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Tabula: clean, inspect and prepare CSV data privately in your browser. No uploads, no account, no cost." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0F172A" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <title>Tabula: CSV data cleaning, in your browser</title>
+    <style>
+      /* Hallmark Critical (floor-16 + PHESRV) · metric: Data-Dense Dashboard x Minimalism · surface: absolute · posture: restrained · theme: user named palette (DESIGN.md, by request) · modes: light+dark · shape: app screen · data: sample · nav: tool rail + tabs · footer: status bar · hero: import dropzone · brand: Tabula (spec 2026-12-10) · PHESRV P4 H4 E4 S4 R4 V3 */
+      /* Floor rule 4: never allow horizontal page scroll. */
+      html,
+      body {
+        overflow-x: clip;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Tabula needs JavaScript to clean CSV files. Everything runs locally in your browser. No data is uploaded anywhere.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tabula quality report — sample-data.csv</title>
+<style>
+  body { font-family: system-ui, sans-serif; color: #020617; background: #f8fafc; margin: 2rem auto; max-width: 800px; padding: 0 1rem; }
+  h1 { font-size: 1.4rem; } h2 { font-size: 1.1rem; margin-top: 1.6rem; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border: 1px solid #e2e8f0; padding: 0.4rem 0.6rem; text-align: left; font-size: 0.9rem; }
+  th { background: #e8ecf1; }
+  .muted { color: #475569; }
+</style>
+</head>
+<body>
+<h1>Tabula — data quality report</h1>
+<p class="muted">Generated 2026-12-09T21:49:37.917Z · file: sample-data.csv</p>
+<h2>Summary</h2>
+<table>
+<tr><th>Rows before</th><td>8</td><th>Rows after</th><td>6</td></tr>
+<tr><th>Columns before</th><td>6</td><th>Columns after</th><td>6</td></tr>
+<tr><th>Empty cells</th><td>1</td><th>Duplicate rows</th><td>0</td></tr>
+</table>
+<h2>Operations performed</h2>
+<table><tr><th>#</th><th>Operation</th><th>Rows after</th><th>Cells changed</th></tr>
+<tr><td>1</td><td>ops.trim</td><td>8</td><td>1</td></tr>
+<tr><td>2</td><td>ops.removeDuplicates</td><td>7</td><td>0</td></tr>
+<tr><td>3</td><td>ops.removeEmptyRows</td><td>6</td><td>0</td></tr>
+</table>
+<h2>Findings</h2>
+<table><tr><th>Rule</th><th>Severity</th><th>Column</th><th>Count</th></tr>
+<tr><td>invalid-email</td><td>possible</td><td>email</td><td>2</td></tr>
+<tr><td>mixed-types</td><td>possible</td><td>signup date</td><td>1</td></tr>
+<tr><td>date-format-mixed</td><td>possible</td><td>signup date</td><td>3</td></tr>
+<tr><td>invalid-number</td><td>confirmed</td><td>amount</td><td>1</td></tr>
+<tr><td>mixed-types</td><td>possible</td><td>amount</td><td>1</td></tr>
+<tr><td>missing-values</td><td>info</td><td>notes</td><td>1</td></tr>
+</table>
+<h2>Warnings</h2>
+<p>delimiter-uncertain</p>
+<p class="muted">This report is generated locally in your browser. No data was uploaded anywhere.</p>
+</body>
+</html>

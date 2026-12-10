@@ -1,0 +1,79 @@
+⎯⎯⎯⎯⎯⎯ Failed Tests 76 ⎯⎯⎯⎯⎯⎯⎯
+ FAIL  tests/unit/cleanOps.test.ts > trim > removes leading and trailing spaces in selected columns
+ FAIL  tests/unit/cleanOps.test.ts > trim > works on all columns when none selected
+ FAIL  tests/unit/cleanOps.test.ts > normalizeSpaces > collapses repeated whitespace
+ FAIL  tests/unit/cleanOps.test.ts > changeCase > upper, lower, title, sentence
+ FAIL  tests/unit/cleanOps.test.ts > removeDuplicates > removes duplicate rows keeping the first
+ FAIL  tests/unit/cleanOps.test.ts > removeDuplicates > removes duplicates using selected columns only
+ FAIL  tests/unit/cleanOps.test.ts > empty rows and columns > removes empty rows
+ FAIL  tests/unit/cleanOps.test.ts > empty rows and columns > removes empty columns
+ FAIL  tests/unit/cleanOps.test.ts > findReplace > replaces all literal occurrences
+ FAIL  tests/unit/cleanOps.test.ts > findReplace > supports case-insensitive and whole-cell modes
+ FAIL  tests/unit/cleanOps.test.ts > missing values > fills missing values in selected columns
+ FAIL  tests/unit/cleanOps.test.ts > missing values > drops rows with missing values in selected columns
+ FAIL  tests/unit/cleanOps.test.ts > missing values > fills missing numeric values with mean/median/zero
+ FAIL  tests/unit/cleanOps.test.ts > dates > standardizes dates to ISO and leaves invalid values untouched
+ FAIL  tests/unit/cleanOps.test.ts > dates > standardizes to dmy and mdy output
+ FAIL  tests/unit/cleanOps.test.ts > validation ops > clearInvalid clears bad emails but leaves good ones
+ FAIL  tests/unit/cleanOps.test.ts > validation ops > dropInvalidRows removes rows with bad numbers
+ FAIL  tests/unit/cleanOps.test.ts > convertColumn > converts text numbers by stripping thousands separators
+ FAIL  tests/unit/cleanOps.test.ts > structure ops > renames a column
+ FAIL  tests/unit/cleanOps.test.ts > structure ops > reorders columns and appends unlisted ones
+ FAIL  tests/unit/cleanOps.test.ts > structure ops > splits a column by separator
+ FAIL  tests/unit/cleanOps.test.ts > structure ops > merges columns with a separator and can drop originals
+ FAIL  tests/unit/cleanOps.test.ts > structure ops > removes and selects columns
+ FAIL  tests/unit/cleanOps.test.ts > structure ops > removes rows by value
+ FAIL  tests/unit/cleanOps.test.ts > previewOp > previews affected rows, samples and possible data loss without mutating
+ FAIL  tests/unit/cleanOps.test.ts > previewOp > shows before/after samples for cell changes
+ FAIL  tests/unit/cleanOps.test.ts > previewOp > caps samples
+ FAIL  tests/unit/cleanOps.test.ts > applyOps > applies a pipeline in order
+ FAIL  tests/unit/csv.test.ts > parseCsvText > parses a normal CSV with a header
+ FAIL  tests/unit/csv.test.ts > parseCsvText > parses quoted fields containing line breaks
+ FAIL  tests/unit/csv.test.ts > parseCsvText > supports missing headers by generating column names
+ FAIL  tests/unit/csv.test.ts > parseCsvText > pads ragged rows and keeps the data
+ FAIL  tests/unit/csv.test.ts > parseCsvText > preserves leading zeros
+ FAIL  tests/unit/csv.test.ts > parseCsvText > preserves international text (Urdu, Arabic, CJK)
+ FAIL  tests/unit/csv.test.ts > parseCsvText > keeps date-like values as text
+ FAIL  tests/unit/export.test.ts > sanitizeFormulaValue (CSV formula injection protection) > guards dangerous formula characters
+ FAIL  tests/unit/export.test.ts > sanitizeFormulaValue (CSV formula injection protection) > guards minus-prefixed non-numeric formula payloads
+ FAIL  tests/unit/export.test.ts > escapeCsvCell > quotes only when needed in minimal mode
+ FAIL  tests/unit/export.test.ts > escapeCsvCell > quotes everything in all mode
+ FAIL  tests/unit/export.test.ts > toCsv > exports headers and rows in column order
+ FAIL  tests/unit/export.test.ts > toCsv > can exclude the header
+ FAIL  tests/unit/export.test.ts > toCsv > supports custom delimiters and CRLF line endings
+ FAIL  tests/unit/export.test.ts > toCsv > preserves international characters, empty cells and leading zeros
+ FAIL  tests/unit/export.test.ts > toCsv > preserves negative numbers as plain values
+ FAIL  tests/unit/export.test.ts > toCsv > protects against formula injection by default
+ FAIL  tests/unit/export.test.ts > toCsv > can disable formula protection explicitly
+ FAIL  tests/unit/export.test.ts > toCsv > exports a selected subset of columns in the requested order
+ FAIL  tests/unit/export.test.ts > toCsv > adds a UTF-8 BOM when requested
+ FAIL  tests/unit/export.test.ts > toCsv > quotes all values when requested to protect identifiers
+ FAIL  tests/unit/export.test.ts > buildFileName > adds .csv and strips unsafe characters
+ FAIL  tests/unit/history.test.ts > HistoryManager > applies ops and records history
+ FAIL  tests/unit/history.test.ts > HistoryManager > undoes and redoes
+ FAIL  tests/unit/history.test.ts > HistoryManager > labels entries for the UI
+ FAIL  tests/unit/i18n.test.ts > i18n catalog integrity > ships the six required languages
+ FAIL  tests/unit/i18n.test.ts > i18n catalog integrity > mark RTL languages correctly
+ FAIL  tests/unit/i18n.test.ts > t() > translates keys and interpolates params
+ FAIL  tests/unit/i18n.test.ts > t() > interpolate replaces every placeholder
+ FAIL  tests/unit/quality.test.ts > value helpers > validates emails strictly enough to catch typos
+ FAIL  tests/unit/quality.test.ts > value helpers > parses numbers with separators but keeps leading-zero ids distinct
+ FAIL  tests/unit/quality.test.ts > value helpers > parses common date formats and rejects nonsense
+ FAIL  tests/unit/quality.test.ts > value helpers > infers column types
+ FAIL  tests/unit/quality.test.ts > profileColumns > profiles numbers with stats
+ FAIL  tests/unit/quality.test.ts > profileColumns > profiles text with length info and top values
+ FAIL  tests/unit/quality.test.ts > profileColumns > does not compute meaningless numeric stats for text
+ FAIL  tests/unit/quality.test.ts > analyzeQuality > counts rows, columns, empty cells, duplicate rows and empty rows
+ FAIL  tests/unit/quality.test.ts > analyzeQuality > flags leading/trailing whitespace as confirmed problems
+ FAIL  tests/unit/quality.test.ts > analyzeQuality > flags inconsistent casing as a possible problem
+ FAIL  tests/unit/quality.test.ts > analyzeQuality > flags invalid emails in an email column as confirmed
+ FAIL  tests/unit/quality.test.ts > analyzeQuality > flags invalid numbers in a numeric column
+ FAIL  tests/unit/quality.test.ts > analyzeQuality > reports low-cardinality columns as informational
+ FAIL  tests/unit/quality.test.ts > analyzeQuality > reports possible outliers in numeric columns as informational
+ FAIL  tests/unit/quality.test.ts > analyzeQuality > flags empty columns as confirmed
+ FAIL  tests/unit/quality.test.ts > analyzeQuality > detects mixed data types in a column
+ FAIL  tests/unit/recipes.test.ts > validateRecipeObject > accepts a valid recipe
+ FAIL  tests/unit/recipes.test.ts > parseRecipeText > parses valid JSON
+ FAIL  tests/unit/recipes.test.ts > serializeRecipe / createRecipe > round-trips a recipe
+ Test Files  7 failed (7)
+      Tests  76 failed | 53 passed (129)
